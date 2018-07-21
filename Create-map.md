@@ -1,1 +1,2 @@
-https://github.com/track-box/trackbox-map/issues/3
+- Create map tiles https://github.com/track-box/trackbox-map/issues/3
+- map.json https://github.com/track-box/trackbox-map/tree/master/json
