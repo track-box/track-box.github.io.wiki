@@ -1,1 +1,1 @@
-https://github.com/track-box/trackbox-map/issues/3
+trackbox-map#3
